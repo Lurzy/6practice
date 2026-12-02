@@ -3,6 +3,8 @@
   <PropertyGroup>
     <OutputType>Exe</OutputType>
     <TargetFramework>net8.0</TargetFramework>
+    <!-- запускаться на .NET 9, 10, 11 без установки рантайма 8.0 -->
+    <RollForward>LatestMajor</RollForward>
     <RootNamespace>FintechSolution.WorkerApp</RootNamespace>
     <AssemblyName>WorkerApp</AssemblyName>
     <ImplicitUsings>disable</ImplicitUsings>
