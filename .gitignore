@@ -1,0 +1,14 @@
+# Сборка и артефакты .NET
+bin/
+obj/
+*.user
+*.suo
+.vs/
+
+# Rider / VS Code
+.idea/
+.vscode/
+
+# ОС
+Thumbs.db
+.DS_Store
